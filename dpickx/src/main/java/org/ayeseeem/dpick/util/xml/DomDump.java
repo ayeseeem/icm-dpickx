@@ -16,14 +16,14 @@ import org.slf4j.LoggerFactory;
 import org.w3c.dom.Node;
 
 /**
- * Helper for examining XML and HTML DOMs
+ * Helper for examining XML and HTML DOMs.
  */
 public class DomDump {
 
     private static final Logger logger = LoggerFactory.getLogger(DomDump.class);
 
     /**
-     * Safely prints (part of) a DOM to the console, logging any errors
+     * Safely prints (part of) a DOM to the console, logging any errors.
      *
      * @param node
      *            part of DOM to print
@@ -33,7 +33,7 @@ public class DomDump {
     }
 
     /**
-     * Safely prints (part of) a DOM, logging any errors
+     * Safely prints (part of) a DOM, logging any errors.
      *
      * @param node
      *            part of DOM to print

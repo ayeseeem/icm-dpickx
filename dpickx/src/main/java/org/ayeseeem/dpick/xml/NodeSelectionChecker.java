@@ -12,7 +12,7 @@ import org.w3c.dom.NodeList;
 
 /**
  * Class to help make assertions about a selection of DOM {@link Node}s, for
- * example when selected by XPath expressions
+ * example when selected by XPath expressions.
  */
 public class NodeSelectionChecker {
 
@@ -20,7 +20,7 @@ public class NodeSelectionChecker {
     private final String selectionExpression;
 
     /**
-     * Creates a helper for analysing the resultant {@link NodeList}
+     * Creates a helper for analysing the resultant {@link NodeList}.
      *
      * @param nodes
      *            the node list
@@ -66,7 +66,7 @@ public class NodeSelectionChecker {
     }
 
     /**
-     * Asserts that the given condition is {@code true}, and fails if it is not
+     * Asserts that the given condition is {@code true}, and fails if it is not.
      *
      * @param condition
      *            the condition that is expected to be true
@@ -84,7 +84,7 @@ public class NodeSelectionChecker {
     }
 
     /**
-     * Handles a failure
+     * Handles a failure.
      *
      * @param message
      *            the reason for the failure

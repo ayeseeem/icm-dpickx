@@ -23,7 +23,7 @@ public class DomHelper {
 
     /**
      * Sets a namespace context for so that the XPaths used by
-     * {@link DomHelper#getNodes(String)} will work with XML namespaces
+     * {@link DomHelper#getNodes(String)} will work with XML namespaces.
      *
      * @param nsContext
      *            context to use
