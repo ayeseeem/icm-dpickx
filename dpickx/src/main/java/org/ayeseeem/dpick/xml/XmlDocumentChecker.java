@@ -56,6 +56,8 @@ public class XmlDocumentChecker {
      * matchers. The node must be present, and it must be the only one: there cannot
      * be more than one.
      *
+     * @param <T>
+     *            the type produced by the converter
      * @param xpathNodeMatchers
      *            the XPath to capture from
      * @param converter
@@ -92,6 +94,8 @@ public class XmlDocumentChecker {
      * does not have to be there - it's optional - but if it's there, it must be the
      * only one: there cannot be more than one.
      *
+     * @param <T>
+     *            the type produced by the converter
      * @param xpathNodeMatchers
      *            the XPath to capture from
      * @param converter
